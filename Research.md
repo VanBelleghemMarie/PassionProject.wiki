@@ -1,11 +1,13 @@
 # Problemen die vzw de knuffelpootjes heeft:
-## Heel veel kittens na kittenseizoen
+## Kittens na kittenseizoen
+- Na het kittenseizoen hebben ze altijd heel veel kittens
 - Kittens kunnen enkel nog per twee geadopteerd worden, behalve als er al een kat is.
 - Zorgt dit ervoor dat mensen minder snel een kat adopteren?
-## Hebben altijd vrijwilligers nodig
+## vrijwilligers nodig
 - Er is altijd veel werk.
-- Wat kunnen mensen doen om te helpen?
-## Veel van de honden in het asiel zijn dieren die niet meer gewild waren door hun vorige gezin.
+- Mensen kunnen op veel manieren helpen.
+## Honden 
+- Veel van de honden in het asiel zijn dieren die niet meer gewild waren door hun vorige gezin.
 - Soms kwam dit door dat de hond agressie problemen had
 - Soms was het omdat het baasje er niet goed voor konden zorgen
 - Veel van hun honden kunnen niet met kinderen omgaan. Dit zorgt dat een groot deel van de mogelijke mensen die hun kunnen adopteren wegvallen.

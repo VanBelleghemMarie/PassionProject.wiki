@@ -80,7 +80,7 @@ Volwassen honden krijgen 1 of 2 maaltijden per dag.
 
 Hier wissel je best al tussen vlees en plantaardig eten, anders kan die ziek worden.
 
-Je kan kiezen tussen droog en nat voedsel, maar wissel niet te veel af. Als je dit wel doet doe jet dan geleidelijk aan en zorg dat je nog steeds een beetje van het vorige toevoegd zodat de hond geen diarree krijgt.
+Je kan kiezen tussen droog en nat voedsel, maar wissel niet te veel af. Als je dit wel doet doe het dan geleidelijk aan en zorg dat je nog steeds een beetje van het vorige toevoegd zodat de hond geen diarree krijgt.
 
 p 10
 

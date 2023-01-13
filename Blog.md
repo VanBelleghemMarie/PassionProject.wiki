@@ -1,5 +1,6 @@
 # 07/01
-Deze namiddag ben ik naar vzw knuffelpootjes gegaan om ze wat vragen te stellen. Dit deed ik natuurlijk na ze eerst een mail te sturen of dit wel goed was voor hun. Daar heb ik samen gezeten met Brenda, die me veel kon vertellen over het asiel zelf, maar die me ook veel tips kon geven over hoe kinderen zich kunnen gedragen rond honden. Het volledige uitgeschreven interview kan je vinden bij de [pagina over de 
+Deze namiddag ben ik naar vzw knuffelpootjes gegaan om ze wat vragen te stellen. Dit deed ik natuurlijk na ze eerst een mail te sturen of dit wel goed was voor hun. Daar heb ik samen gezeten met Brenda, die me veel kon vertellen over het asiel zelf, maar die me ook veel tips kon geven over hoe kinderen zich kunnen gedragen rond honden. Het volledige uitgeschreven interview kan je vinden bij de [pagina over vzw de knuffelpootjes](https://github.com/VanBelleghemMarie/PassionProject/wiki/VZW-de-knuffelpootjes#interview-met-vzw)
+
 ![IMG_8013 Small](https://user-images.githubusercontent.com/55881701/212313062-f6c4459a-c9ff-4400-8ac9-9724f5c19fdb.jpeg)
 ![IMG_8014 Small](https://user-images.githubusercontent.com/55881701/212313064-2cb0cef3-3456-4e08-a1d0-62a885ae7000.jpeg)
 ![IMG_8015 Small](https://user-images.githubusercontent.com/55881701/212313067-e819dae9-37d9-4ab1-9030-7cd415dda7ee.jpeg)
@@ -57,6 +58,12 @@ Ook heb ik mijn schets van de living wat netter gemaakt en ingekleurd zodat ik d
 Ik heb ook al een andere hond eens geschetst om te kijken of ik de stijl gemakkelijk kon doortrekken. Ik tekende dan ook de eerste hond in een andere positie om ze zien of het nog op de zelfde hond leek als ik dit deed, dit was al iets moeilijker voor mij.
 <img width="656" alt="Screenshot 2023-01-13 at 12 19 32" src="https://user-images.githubusercontent.com/55881701/212308403-f30fe72d-4255-40ee-a8df-441fb0ef6bf5.png">
 <img width="656" alt="Screenshot 2023-01-13 at 12 20 03" src="https://user-images.githubusercontent.com/55881701/212308491-6ef823f9-948a-404d-a3c9-3576eae3178e.png">
+
+Ik paste ook de content lijst aan zodat het enkel nog focust op wat de kinderen over het onderwerp zelf moeten leren. Ook heb ik er een volgorde in gestoken zodat alles zoals een verhaaltje mooi op elkaar volgt en het wat logischer is.
+
+![IMG_8023 Small](https://user-images.githubusercontent.com/55881701/212314777-1367fedf-705a-4d28-85d6-1325f0413342.jpeg)
+
+
 
 
 # 13/01

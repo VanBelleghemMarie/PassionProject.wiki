@@ -71,7 +71,8 @@ Ik paste ook de content lijst aan zodat het enkel nog focust op wat de kinderen 
 # 13/01
 Deze morgen had ik het eerste gesprek met mijn coach, Griet. Hier hebben we mijn vooruitgang wat besproken en heeft ze mij wat tips gegeven die mij verder kunnen helpen, zoals voor de keuze van de stijl, mijn planning en voor de proces report. Je kan hier de [uitgebreide versie](https://github.com/VanBelleghemMarie/PassionProject/wiki/Feedback#1301) terugvinden.
 
-![IMG_8016 Small](https://user-images.githubusercontent.com/55881701/212308819-b0ab231c-3ee2-40ba-a675-df436267ebdc.jpeg)
+![IMG_8018 Small](https://user-images.githubusercontent.com/55881701/212315204-5e9d7586-95b4-4850-a7fb-8f0d5a7920ae.jpeg)
+
 
 
 # bibliografie

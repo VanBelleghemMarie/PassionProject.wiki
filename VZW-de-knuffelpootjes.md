@@ -58,6 +58,7 @@ Enkele tips die ik altijd meegeef:
 - Met een slipketting maak je een hond aggresiever - dan maak je het probleem erger.
 - Het is een wisselwerking, als je ze goed behandeld zullen ze ook braaf zijn.
 
+## Is dit een idee waar jullie iets aan zouden hebben?
 het is zeker een goed idee en zou erg handig zijn. Wij geven zelf ook altijd deze tips mee aan kinderen als ze langskomen met scholen of leefgroepen omdat we dit super belangrijk vinden. We hebben zelf onlangs nog een hond binnengekregen waarvan ze zeiden dat die agressief was geweest naar een kind toe. Later bleek dan dan het kind een potlood in de neus van de hond had gestoken.
 
 Honden hebben maar een manier van zichzelf te uitten als ze zich niet goed voelen bij een persoon. Het is aan ons om te leren hoe we het best met hun omgaan.

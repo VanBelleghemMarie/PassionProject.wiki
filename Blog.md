@@ -46,6 +46,9 @@ _(horribleHorris, 2019)_
 Ook tekende ik een eerste hondje die ik dan kon gebruiken om Duik uit te testen.
 <img width="1438" alt="Screenshot 2023-01-13 at 12 13 16" src="https://user-images.githubusercontent.com/55881701/212307151-09f8ded4-34e7-4a33-9a07-44579e40a9e1.png">
 
+Hier heb ik de poten, de staart en het hoofd in verschillende layers gezet om zo elk deel apart te kunnen animeren.
+
+![20230113_163346](https://user-images.githubusercontent.com/55881701/212358768-9ebd99e3-25fb-43b0-ab42-a6462ea6a191.GIF)
 
 
 # 12/01

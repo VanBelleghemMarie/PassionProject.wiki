@@ -1,8 +1,9 @@
 # 07/01
-Deze namiddag ben ik naar vzw knuffelpootjes gegaan om ze wat vragen te stellen. Dit deed ik natuurlijk na ze eerst een mail te sturen of dit wel goed was voor hun. Daar heb ik samen gezeten met Brenda, die me veel kon vertellen over het asiel zelf, maar die me ook veel tips kon geven over hoe kinderen zich kunnen gedragen rond honden. Het volledige uitgeschreven interview kan je vinden bij de [pagina over de knuffelpootjes](https://github.com/VanBelleghemMarie/PassionProject/wiki/VZW-de-knuffelpootjes)
-![IMG_8013 Small](https://user-images.githubusercontent.com/55881701/212298207-389cee96-29b7-463b-b15b-895b3174845a.PNG)
-![IMG_8014 Small](https://user-images.githubusercontent.com/55881701/212298234-566c450d-8e59-409a-86a4-8096925d9063.PNG)
-![IMG_8015 Small](https://user-images.githubusercontent.com/55881701/212298249-0b56afad-8ad5-4aec-ab4a-47a06b2ac785.PNG)
+Deze namiddag ben ik naar vzw knuffelpootjes gegaan om ze wat vragen te stellen. Dit deed ik natuurlijk na ze eerst een mail te sturen of dit wel goed was voor hun. Daar heb ik samen gezeten met Brenda, die me veel kon vertellen over het asiel zelf, maar die me ook veel tips kon geven over hoe kinderen zich kunnen gedragen rond honden. Het volledige uitgeschreven interview kan je vinden bij de [pagina over de 
+![IMG_8013 Small](https://user-images.githubusercontent.com/55881701/212313062-f6c4459a-c9ff-4400-8ac9-9724f5c19fdb.jpeg)
+![IMG_8014 Small](https://user-images.githubusercontent.com/55881701/212313064-2cb0cef3-3456-4e08-a1d0-62a885ae7000.jpeg)
+![IMG_8015 Small](https://user-images.githubusercontent.com/55881701/212313067-e819dae9-37d9-4ab1-9030-7cd415dda7ee.jpeg)
+
 _notities die ik op het moment zelf snel nam om alles bij te houden_
 
 # 10/01
@@ -11,19 +12,23 @@ Vandaag heb ik mij vooral gefocust op research. Ik had voor de pitch in december
 Toen ik vorige week ging praten met de mensen van vzw de knuffelpootjes had Brenda mij verteld over een boek die ze zelf lang geleden had gekocht. Dit was Kind & hond van Martin Gaus. Ze gebruikte het advies van in dit boek zelf ook voor haar eigen kinderen en ze geeft dit advies ook aan kinderen die op bezoek komen. Zelf kon ik dit specifieke boek niet vinden, maar ik heb wel enkele andere boeken gevonden die me in mijn research hebben geholpen. Zo heb ik 'Mijn hond en ik' van Chris Dusauchoit gelezen waar ik veel uit heb geleerd, dit kan je terugvinden bij mijn [research ](https://github.com/VanBelleghemMarie/PassionProject/wiki/Research#mijn-hond-en-ik). 
 
 ![IMG_8009 Small](https://user-images.githubusercontent.com/55881701/212298508-d52807d4-2f84-45c9-b5c0-db03f8f95fa9.jpeg)
+
 _Pagina uit het boek waar je kan lezen hoe je slapende honden beter alleen kan laten en waarom dit zo is (Dusauchoit, 2019, p. 135)._
 
 Ook heb ik al hierop gebaseerd een eerste versie gemaakt van de content lijst voor mijn applicatie.
+
 ![IMG_8016 Small](https://user-images.githubusercontent.com/55881701/212299609-2031f080-e1e9-4e6d-b848-cb447bff02bc.jpeg)
 
 
 # 11/01
 Vandaag heb ik verder gelezen in het boek van Chris Dusauchoit en heb ik het ook uitgelezen. Ik ben dan ook begonnen aan een ander boek: De hondencoach van Inge Pauwels. Hier heb ik minder geleerd over hoe kinderen met honden leren omgaan, maar het toonde wel aan dat dit wel degelijk een groot probleem is waar mensen te weinig aandacht aan besteden en dat hierdoor ongelukken gebeuren.
+
 ![IMG_8007 Small](https://user-images.githubusercontent.com/55881701/212299734-ce2c1160-c2c0-473f-b81f-f87adf0b11f4.jpeg)
 
 Verder heb ik al de eerste schetsen gemaakt voor de eerste kamer, een van de achtergronden die ik nodig heb voor mijn app. 
 
 ![IMG_8017 Small](https://user-images.githubusercontent.com/55881701/212300070-095cd044-a247-4867-a28b-7a97e3a27c08.jpeg)
+
 <img width="1436" alt="Screenshot 2023-01-13 at 11 40 37" src="https://user-images.githubusercontent.com/55881701/212300552-81f260ed-fe90-45ba-9f00-2f65d0caed40.png">
 
 
@@ -43,7 +48,8 @@ Ook tekende ik een eerste hondje die ik dan kon gebruiken om Duik uit te testen.
 
 # 12/01
 Ik heb me vandaag gefocust op het testen van Duik en een eerste versie van een walk cycle gemaakt voor de hond. Het ziet er nog niet helemaal juist uit maar het is al een begin. 
-![](https://user-images.githubusercontent.com/55881701/212307720-70807548-e4cc-4a66-847a-f08986506b9d.mov)
+![20230113_124929](https://user-images.githubusercontent.com/55881701/212313874-169baab1-a794-4233-b71d-4bb40abf219e.GIF)
+
 
 Ook heb ik mijn schets van de living wat netter gemaakt en ingekleurd zodat ik de hond er al eens in kon zetten. Hier heb ik gemerkt dat stijl van de hond en de kamer toch nog te anders zijn en de hond nu niet genoeg opvalt en als gevolg een beetje in de achtergrond verloren gaat. 
 ![Screenshot 2023-01-13 at 12 17 27](https://user-images.githubusercontent.com/55881701/212308006-248e43bb-d026-4225-8ff9-b4557a2b3064.png)

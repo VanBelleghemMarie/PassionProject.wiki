@@ -432,6 +432,9 @@ p147
 
 # Bestaande spelletjes
 Het beste voorbeeld van wat ik wil maken is martha speaks, waar kinderen tussen 4 en 7 nieuwe woorden kunnen leren door een spelletje te spelen. 
+Eerst krijg je een verhaal te horen over een specifiek onderwerp waar moeilijke woorden in staan en je dus de context van de woorden leert. Je  kan dan op deze woorden klikken om een definitie te zien. 
+Je ziet ook een illustratie waar soms dingen met wit omrand zijn. Op deze dingen kan je klikken en dan zie je een animatie. Soms kan je ook dingen verslepen en dan klinkt een geluid als je het juist hebt gedaan.
+Op het einde, bij de word bones kan je nog eens de woorden overlopen voor je uiteindelijk naar een quiz gaat over de woorden. Ze geven je de definitie en je moet dan het juiste woord aanduiden. Als het juist is gooien ze eten naar het scherm, als het fout is komt er een kruis en zeggen ze het juiste woord. Dit woord komt dan op het einde nog eens terug.
 
 <img width="1102" alt="Screenshot 2023-01-13 at 17 15 36" src="https://user-images.githubusercontent.com/55881701/212367423-57b6b58c-ad67-4cd9-85a0-c29ad8d117bf.png">
 

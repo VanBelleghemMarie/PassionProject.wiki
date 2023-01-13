@@ -34,6 +34,7 @@ Verder heb ik al de eerste schetsen gemaakt voor de eerste kamer, een van de ach
 
 
 Daarna ben ik op zoek gegaan naar iets waarmee ik character animatie mee kon doen. Dan heb ik uiteindelijk op Duik bassel gevonden en heb ik hier wat tutorials voor gezocht. 
+
 ![Screenshot 2023-01-13 at 11 48 29](https://user-images.githubusercontent.com/55881701/212302218-aaa3afd6-3264-49f5-b5ad-da1c5b11e8a9.png)
 _(Keyframe Academy, 2020)_
 
@@ -49,21 +50,22 @@ Ook tekende ik een eerste hondje die ik dan kon gebruiken om Duik uit te testen.
 
 # 12/01
 Ik heb me vandaag gefocust op het testen van Duik en een eerste versie van een walk cycle gemaakt voor de hond. Het ziet er nog niet helemaal juist uit maar het is al een begin. 
+
 ![20230113_124929](https://user-images.githubusercontent.com/55881701/212313874-169baab1-a794-4233-b71d-4bb40abf219e.GIF)
 
 
 Ook heb ik mijn schets van de living wat netter gemaakt en ingekleurd zodat ik de hond er al eens in kon zetten. Hier heb ik gemerkt dat stijl van de hond en de kamer toch nog te anders zijn en de hond nu niet genoeg opvalt en als gevolg een beetje in de achtergrond verloren gaat. 
+
 ![Screenshot 2023-01-13 at 12 17 27](https://user-images.githubusercontent.com/55881701/212308006-248e43bb-d026-4225-8ff9-b4557a2b3064.png)
 
 Ik heb ook al een andere hond eens geschetst om te kijken of ik de stijl gemakkelijk kon doortrekken. Ik tekende dan ook de eerste hond in een andere positie om ze zien of het nog op de zelfde hond leek als ik dit deed, dit was al iets moeilijker voor mij.
+
 <img width="656" alt="Screenshot 2023-01-13 at 12 19 32" src="https://user-images.githubusercontent.com/55881701/212308403-f30fe72d-4255-40ee-a8df-441fb0ef6bf5.png">
 <img width="656" alt="Screenshot 2023-01-13 at 12 20 03" src="https://user-images.githubusercontent.com/55881701/212308491-6ef823f9-948a-404d-a3c9-3576eae3178e.png">
 
 Ik paste ook de content lijst aan zodat het enkel nog focust op wat de kinderen over het onderwerp zelf moeten leren. Ook heb ik er een volgorde in gestoken zodat alles zoals een verhaaltje mooi op elkaar volgt en het wat logischer is.
 
 ![IMG_8023 Small](https://user-images.githubusercontent.com/55881701/212314777-1367fedf-705a-4d28-85d6-1325f0413342.jpeg)
-
-
 
 
 # 13/01

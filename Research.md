@@ -429,3 +429,10 @@ spelen is een uitlaatklep en het leert dieren hoe ze met soortgenoten moeten omg
 p147
 
 ‘ouders zeggen soms uitdrukkelijk dat ze een hond in huis halen om hun kinderen te leren wat verantwoordelijkheid is en zorg dragen, niet voor spullen maar voor een levend wezen, een hond die op tijd zijn eten en drinken moet krijgen en zijn wandeling en zijn spelletje.’
+
+# Bestaande spelletjes
+Het beste voorbeeld van wat ik wil maken is martha speaks, waar kinderen tussen 4 en 7 nieuwe woorden kunnen leren door een spelletje te spelen. 
+
+<img width="1102" alt="Screenshot 2023-01-13 at 17 15 36" src="https://user-images.githubusercontent.com/55881701/212367423-57b6b58c-ad67-4cd9-85a0-c29ad8d117bf.png">
+
+_Martha Speaks - True Stories. (z.d.). https://pbskids.org/martha/stories/truestories/index.html_

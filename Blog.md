@@ -65,7 +65,7 @@ Ik heb me vandaag gefocust op het testen van Duik en een eerste versie van een w
 
 ![20230113_124929](https://user-images.githubusercontent.com/55881701/212313874-169baab1-a794-4233-b71d-4bb40abf219e.GIF)
 
-## Illustratie
+## Illustratie kamer
 Ook heb ik mijn schets van de living wat netter gemaakt en ingekleurd zodat ik de hond er al eens in kon zetten. Hier heb ik gemerkt dat stijl van de hond en de kamer toch nog te anders zijn en de hond nu niet genoeg opvalt en als gevolg een beetje in de achtergrond verloren gaat. 
 
 ![Screenshot 2023-01-13 at 12 17 27](https://user-images.githubusercontent.com/55881701/212308006-248e43bb-d026-4225-8ff9-b4557a2b3064.png)

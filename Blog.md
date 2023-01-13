@@ -19,6 +19,7 @@ Toen ik vorige week ging praten met de mensen van vzw de knuffelpootjes had Bren
 
 _Pagina uit het boek waar je kan lezen hoe je slapende honden beter alleen kan laten en waarom dit zo is (Dusauchoit, 2019, p. 135)._
 
+## Eerste content lijst
 Ook heb ik al hierop gebaseerd een eerste versie gemaakt van de content lijst voor mijn applicatie.
 
 ![IMG_8016 Small](https://user-images.githubusercontent.com/55881701/212299609-2031f080-e1e9-4e6d-b848-cb447bff02bc.jpeg)

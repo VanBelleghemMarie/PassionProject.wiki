@@ -21,8 +21,8 @@ Zet er elke dag wat je hebt gedaan en zet er screenshots of foto's bij, dan kan 
 ### Proces report
 Hiervoor maak je gewoon een overzicht van de OLR's waar je deze week aan gewerkt hebt. Je toont aan op welke manier je dat hebt gedaan via screenshots. Je kan hierbij ook een link zetten naar je blog waar een uitgebreide uitleg bij staat.
 
-#16/01
-#coach
+# 16/01
+## coach
 ### proces report 2
 Je proces report was goed ingevuld, je kon goed alles lezen en dan de links volgen om naar de volledige uitleg te gaan.
 

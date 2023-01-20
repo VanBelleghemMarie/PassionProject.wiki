@@ -89,9 +89,66 @@ Deze morgen had ik het eerste gesprek met mijn coach, Griet. Hier hebben we mijn
 
 ![IMG_8018 Small](https://user-images.githubusercontent.com/55881701/212315204-5e9d7586-95b4-4850-a7fb-8f0d5a7920ae.jpeg)
 
+#14/01
+Na het consult met mijn coach van gisteren vond ik het interessant om de mening te vragen van mijn doelgroep over welke stijl ik zou moeten gebruiken. Hiervoor had ik 3 pinterest borden gemaakt die elk een paar illustraties hadden die een verschillend niveau van detail hadden. Deze heb ik dan aan 4 meisjes die na mij piano les hebben gevraagd getoond en ze dan gevraagd om het blad aan te duiden die ze het leukst vonden. Dan vroeg ik ze ook om een kruisje te zetten bij de illustratie die hen het meest aansprak.
+
+![IMG_8221 Medium](https://user-images.githubusercontent.com/55881701/213712495-91c3b931-945d-4a05-8beb-d884d3fab5ad.jpeg)
+(1)
+
+![IMG_8222 Medium](https://user-images.githubusercontent.com/55881701/213712500-e2ef0637-463b-4803-8b1e-ce4ccfc40306.jpeg)
+(2)
+
+![IMG_8224 Medium](https://user-images.githubusercontent.com/55881701/213712501-cd8c392c-0ac5-4fa6-b0ae-4208f1b9b374.jpeg)
+(3)
+
+Ze keken eerst goed naar alle illustraties en besloten dan welke ze het leukst vonden.
+Het viel onmiddellijk op dat ze allemaal gekozen hadden voor het blad met het meeste detail. Toch hadden ze bij andere ook gezegd dat ze de illustratie grappig vonden, zoals de hond met de rode achtergrond op het tweede blad.
+
+# 16/01
+Vandaag ben ik begonnen met wat research te doen naar hoe je een goed character design maakt om dan laten te kunnen animeren. Dit deed ik door enkele videos te bekijken op zowel youtube als op skillshare.
+Ook heb ik voor de eerste keer geprobeerd om al een hoofd te animeren. In de video die ik volgde werd hiervoor 'joysticks n sliders' gebruikt. Hiermee moet je maar 1 maal de posities van het gezicht keyframen. Het programma zorgt er dan voor dat je later gewoon met een joystick kan bewegen en dan volgt het gezicht de positie. 
+
+![Screenshot 2023-01-20 at 14 33 43](https://user-images.githubusercontent.com/55881701/213706902-efe5e549-ab05-4a93-8d8a-9d8662964301.png)
+_(Jared Freitag, z.d.)_
+![20230120_145850](https://user-images.githubusercontent.com/55881701/213714674-29fb52c7-2e7e-4e6a-9f34-0db2b1546075.GIF)
+
+
+#17/01
+Ik maakte vandaag wat schetsen waar ik de stijl van anderen probeerde na te doen. In een van de skillshare lessen die ik volgde werd gezegd dat dit een goede manier is om van anderen bij te leren. 
+
+![Screenshot 2023-01-20 at 15 14 27](https://user-images.githubusercontent.com/55881701/213718746-3277cf33-856a-4002-83f9-2616ca322074.png)
+_(Gilette z.d.)_
+![character](https://user-images.githubusercontent.com/55881701/213728787-06dbbcf7-e0c8-4ed9-867e-8609ab3a0671.png)
+
+
+Daarna probeerde ik om het character wat aan te passen zodat het meer mijn eigen character werd. Hier heb ik ook besloten om toch iets verder van de realistische stijl te gaan, omdat het al snel bleek dat dit moeilijker zou zijn om te animeren. Ik maakte ook bewust de beslissing om eerst met de mensen te beginnen omdat het dan gemakkelijker was om daarna een hond in dezelfde stijl te tekenen.
+
+## Coach gesprek #2
+Ik had ook het tweede gesprek met mijn coach. 
+We hebben mijn vooruitgang besproken en ze had me nog wat feedback over de characters die ik al had geschetst. We maakten ook al een afspraak voor volgende week. De volledige versie van de feedback kan je [hier](https://github.com/VanBelleghemMarie/PassionProject/wiki/Feedback#1601) vinden.
+
+#18/01
+Vandaag ben ik nog verder gaan zoeken naar een manier om een goed character design te maken. Ik keek hier weer vooral naar videos maar deze keer zocht ik echt naar voorbeelden die voor animatie zouden gebruikt worden. Zo heb ik enkele dingen geleerd waar ik op moet letten, deze kan je bij mijn [research](https://github.com/VanBelleghemMarie/PassionProject/wiki/Research#character-design) terugvinden.
+Daarna maakte ik nog enkele andere schetsen om zelf een idee te hebben van hoe ik wilde dat de characters er uit zagen.
+![IMG_8196 Medium](https://user-images.githubusercontent.com/55881701/213729857-dcf2cafb-ee8a-458a-afc4-5b685a713f91.jpeg)
+
+
+#19/01
+Ik heb het design van de papa iets aangepast zodat het meer bij dat van de mama past.
+Ook paste ik de kleuren aan gebaseerd op wat ik leerde uit de kleurtheorie. Zo is de mama nu oranje, en de papa blauw. Ik zal waarschijnlijk nog op zoek gaan naar een manier waar dit beter samen past.
+Ik heb ook de schetsen die ik gemaakt heb in illustrator overgezet. Dit nam redelijk wat tijd in beslag omdat alles in aparte lagen moet staan om het dan later te kunnen animeren. 
+
+![schetsen characters](https://user-images.githubusercontent.com/55881701/213744924-ae40ed63-3eba-4d51-af60-434a3f78de37.jpg)
+_ver 1_
+
+![characters](https://user-images.githubusercontent.com/55881701/213746701-bc547d0a-ccad-4c8d-a8aa-37930e4bb910.jpg)
+_ver 2_
 
 
 # bibliografie
 Dusauchoit, C. (2019). Mijn hond en ik. Kalmthout: Van Halewyck.
-Keyframe Academy. (2020, 28 mei). An ULTIMATE guide to After Effects Character Rigging. YouTube. https://www.youtube.com/watch?v=AcEIT03Mrzk
-horribleHorris. (2019, 23 april). Pins and Bones with DUIK in After Effects. YouTube. https://www.youtube.com/watch?v=qKwxqt4nfqU
+Keyframe Academy. (2020, 28 mei). An ULTIMATE guide to After Effects Character Rigging. YouTube. Geraadpleegd op 7 januari 2023 https://www.youtube.com/watch?v=AcEIT03Mrzk
+horribleHorris. (2019, 23 april). Pins and Bones with DUIK in After Effects. YouTube. Geraadpleegd op 11 januari 2023 https://www.youtube.com/watch?v=qKwxqt4nfqU
+Rigging/868608893?via=user-profile
+Freitag, J. (z.d.). Professional Character Design & Rigging. Skillshare. Geraadpleegd op 16 januari 2023 https://www.skillshare.com/en/classes/Professional-Character-Design-Rigging/868608893?via=user-profile
+Gillette, E. (z.d.). Break Out of Your Stylistic Rut: How to Improve Your Character Designs Through Emulation. Skillshare. https://www.skillshare.com/en/classes/Break-Out-of-Your-Stylistic-Rut-How-to-Improve-Your-Character-Designs-Through-Emulation/1718940310

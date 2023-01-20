@@ -20,3 +20,14 @@ Zet er elke dag wat je hebt gedaan en zet er screenshots of foto's bij, dan kan 
 
 ### Proces report
 Hiervoor maak je gewoon een overzicht van de OLR's waar je deze week aan gewerkt hebt. Je toont aan op welke manier je dat hebt gedaan via screenshots. Je kan hierbij ook een link zetten naar je blog waar een uitgebreide uitleg bij staat.
+
+#16/01
+## proces report
+Je proces report was goed ingevuld, je kon goed alles lezen en dan de links volgen om naar de volledige uitleg te gaan.
+
+## planning
+Goed dat je planning zo gedetailleerd is. Je hebt ook genoeg lege hokken waar je dan dingen kan schuiven als het nodig is.
+(Ik legde uit dat ik deze wel nog zou moeten aanpassen omdat ik ziek was geweest in het weekend en dus niets heb kunnen doen hierdoor. Ook had ik wat beslissingen genomen waardoor bepaalde dingen minder tijd in beslag zouden nemen waardoor deze dus ook weer zou veranderen.) Dat is goed, nu zie je ook waarom het handiger is om de planning online te doen, zo kan je veel gemakkelijker en overzichtelijker dingen aanpassen.
+
+## Characters 
+Let op dat je niet te veel overtekent en je wel echt zelf een character maakt in je eigen stijl. Het zou ook helpen om een kleurpallet te maken zodat alles bij elkaar past.

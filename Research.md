@@ -438,4 +438,30 @@ Op het einde, bij de word bones kan je nog eens de woorden overlopen voor je uit
 
 <img width="1102" alt="Screenshot 2023-01-13 at 17 15 36" src="https://user-images.githubusercontent.com/55881701/212367423-57b6b58c-ad67-4cd9-85a0-c29ad8d117bf.png">
 
-_Martha Speaks - True Stories. (z.d.). https://pbskids.org/martha/stories/truestories/index.html_
+_Martha Speaks - True Stories. (z.d.). from https://pbskids.org/martha/stories/truestories/index.html_
+
+# Character design
+## Design Eerst ging op op pinterest op zoek naar voorbeelden van character design maar hier liep ik al snel vast omdat veel van deze stijlen niet goed zouden werken voor animatie.
+Ook keek ik naar enkele videos over character design.
+In de skillshare les van Ed Foychuk (z.d.) leerde ik bij over anatomie tekenen, kleurtheorie en hoe bepaalde vormen helpen om een character een bepaald karakter te geven.
+
+![Screenshot 2023-01-20 at 15 46 58](https://user-images.githubusercontent.com/55881701/213726809-be79defe-ee32-4b3b-a82b-6885d8e0ca8d.png)
+_(Foychuk, z.d.)_
+
+Hier maakte ik dan enkele schetsen bij:
+<img width="324" alt="Screenshot 2023-01-20 at 15 54 26" src="https://user-images.githubusercontent.com/55881701/213728604-e01522ea-853a-41cf-bc4c-e1a8fffda8f6.png">
+
+
+
+
+## character design voor rigging
+Later ging ik op zoek naar videos waar mensen uitleg gaven over character design specifiek voor animatie. In een video van ZeBirdBrain (2020) vond ik volgende zaken die belangrijk waren:
+- Geen details op plaatsen waar beweging zal zijn.
+- Geen verticale lijnen die met let lichaam moeten meebewegen
+- Geen textures en gradients die over verschillende delen van het lichaam doorgetrokken worden.
+
+
+#bibliografie
+ZeBirdBrain. (2020). The big DON’Ts of Character design for rigging - (Part 1). YouTube. Geraadpleegd op 17 januari 2023 https://www.youtube.com/watch?v=bHtjXRg5gg8
+
+Foychuk, E. (z.d.). How To DESIGN CHARACTERS for comics, games, and animation. Skillshare. Geraadpleegd op 17 januari 2023, van https://www.skillshare.com/en/classes/How-To-DESIGN-CHARACTERS-for-comics-games-and-animation/1139312835?via=video-control-bar

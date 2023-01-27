@@ -45,7 +45,7 @@ zorg dat deze in dezelfde stijl is als de mama en de papa. Nu lijkt het of de ko
 Je zou ook beter zo weinig mogelijk verschillende kleuren gebruiken in de achtergrond zodat deze niet afleid van de characters.
 Je zou ook het foute perspectief kunnen overdrijven zodat je ziet dat het de bedoeling is. 
 
-## planning
+## planning 3
 Zorg dat je een lijst maakt met wat belangrijkst is en ga deze dan af terwijl je werkt. Zo kan je zeker tegen volgende week de belangrijkste dingen tonen.
 
 

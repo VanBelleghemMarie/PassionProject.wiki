@@ -144,11 +144,117 @@ _ver 1_
 ![characters](https://user-images.githubusercontent.com/55881701/213746701-bc547d0a-ccad-4c8d-a8aa-37930e4bb910.jpg)
 _ver 2_
 
+# 22/01
+Vandaag heb ik het zij aanzicht en achteraanzicht van de papa getekend zodat ik deze dan in illustrator kon overzetten en later kan gebruiken om te animeren.
+![papa cs](https://user-images.githubusercontent.com/55881701/215119184-408bec12-d267-446f-a663-c096b6ae7063.jpg)
+
+Ik heb al wat dingen uitgeprobeerd voor de walk cycle animatie in duik bassel, maar het is redelijk ingewikkeld.
+
+
+# 23/01
+Vandaag moesten we op school ons werk aan elkaar tonen. Ik zie dat ik wel erg achter sta in vergelijking met andere mensen.
+Ik heb ook nog een les gevolgd op skillshare waar ik nog meer kon leren over hoe je goede achtergronden kan tekenen voor animaties.
+
+![Screenshot 2023-01-23 at 16 29 47](https://user-images.githubusercontent.com/55881701/215119926-c4026cc2-3a9e-45c4-8aa5-ddc5428149a4.png)
+
+_(Belvisi, z.d.)_
+
+Dan maakte ik enkele dingen na die hij hier in toonde:
+![background learn](https://user-images.githubusercontent.com/55881701/215120755-df700257-a4c0-4e6a-9f51-292828e9ec3e.jpg)
+
+Dan maakte ik een schets van hoe ik ongeveer wilde dat de living er uit zag:
+![living room](https://user-images.githubusercontent.com/55881701/215121028-88b2228d-c6a6-40f2-ac1b-5af2c080c1e9.png)
+
+Daarna probeerde ik enkele van de dingen uit de skillshare les toe te passen in mijn eigen schets:
+![living room2](https://user-images.githubusercontent.com/55881701/215121160-afe08b78-e5c2-44d4-bd40-5dac76d6b0cb.png)
+
+Voor de manier van tekenen heb ik gekeken naar hoe ze dit in het spel little misfortune doen. Je kan moelijk een jusit perspectief gebruiken als de camera moet meebewegen met je character. Hier zag ik dat ze dit foute perspectief heel erg overdreven.
+Op deze site kan je een paar voorbeelden zien hiervan
+![Screenshot 2023-01-27 at 16 28 10](https://user-images.githubusercontent.com/55881701/215123762-02760fa8-a910-4f20-ba1d-4b7397c97f19.png)
+_(Castello, 2019)_
+
+
+
+# 24/01
+Ik had vandaag weer een gesprek met mijn coach. Daar besproken we weer mijn vooruitgang. Alles wat we besproken hebben kan je [hier](https://github.com/VanBelleghemMarie/PassionProject/wiki/Feedback#2401) vinden.
+
+Daarna maakte ik wat andere schetsen voor de hond en gebruikte ik uiteindelijk een simpelere versie van een van de eerste honden die ik had getekend en zette ik deze over in illustrator.
+![Hond2](https://user-images.githubusercontent.com/55881701/215125073-c439f004-4dec-44b8-a6dd-09418f013c02.png)
+
+Ik heb ook de walk cycle van de papa in duik bassel volledig geanimeerd. Het klopt nog niet helemaal, maar ik heb besloten om eerst de andere dingen verder te animeren en illustreren om geen tijd tekort te komen.
+
+# 25/01
+Vandaag heb ik toch besloten m een andere hond te schetsen die kleiner was. Ik schetste ook al een vooraanzicht, een spelboog en een zittende versie van dezelfde hond. Dan maakte ik nog kleine aanpassingen aan de andere hond en tekende ik wat andere dingen die ik nodig had in mijn animatie. Deze zette ik dan in illustrator.
+
+![honden](https://user-images.githubusercontent.com/55881701/215126747-24604dde-1cd1-444d-8ec0-70454635ed72.jpg)
+
+
+Ik animeerde deze items dan ook al in de scène.
+
+![20230127_164303](https://user-images.githubusercontent.com/55881701/215127269-2420d6b6-29db-479e-a4c0-2a096e2b9152.GIF)
+
+
+# 26/01
+Vandaag animeerde ik de walk cycle van de hond. Hiervoor keek ik naar een tutorial op youtube omdat er toch nog een verschil is tussen die van dieren en mensen.
+
+![Screenshot 2023-01-27 at 14 45 13](https://user-images.githubusercontent.com/55881701/215127898-eed3bbc9-2667-4584-8187-214e2391e98f.png)
+
+(VFXRZ, 2019)
+
+![20230127_165010](https://user-images.githubusercontent.com/55881701/215129464-72751075-aa82-4aae-a2fa-c617829358e2.GIF)
+
+Ook animeerde ik de hond die naar een spelboog gaat:
+
+![20230127_165208](https://user-images.githubusercontent.com/55881701/215129512-b71cd8cb-1702-4a22-bff3-06476f2c9d9c.GIF)
+
+Dan begon ik ook met een design te maken voor de interface zelf:
+
+![Screenshot 2023-01-27 at 16 53 48](https://user-images.githubusercontent.com/55881701/215129799-c8cea6ab-5b19-42d5-815c-3b4e7e28d761.png)
+
+en als laatste animeerde ik kan nog een tik animatie die dient om aan te tonen dat de gebruiker tikt op het scherm:
+
+![20230127_165541](https://user-images.githubusercontent.com/55881701/215130375-17ac30f1-06d9-46c5-890b-5d5a8c890b74.GIF)
+
+# 27/01
+Vandaag werkte ik de achtergronden voor de tuin en voor het wandelen af.
+
+Tuin:
+_schets_
+
+![tuin schets](https://user-images.githubusercontent.com/55881701/215130641-63c52fb7-f9db-466a-93d2-211a0c3e679d.png)
+
+_final_
+
+![tuin](https://user-images.githubusercontent.com/55881701/215130892-17de5df2-cef4-4f05-b130-e429f02e37a6.jpg)
+
+
+Straat:
+_schets_
+
+![straat schets](https://user-images.githubusercontent.com/55881701/215130931-bb964c24-867b-4b34-954f-81b01783e0f4.png)
+
+_final_
+
+![straat](https://user-images.githubusercontent.com/55881701/215130995-6fd14300-ba5b-466b-ad43-4d421e1cb360.jpg)
+
+
+
+
+
 
 # bibliografie
 Dusauchoit, C. (2019). Mijn hond en ik. Kalmthout: Van Halewyck.
 Keyframe Academy. (2020, 28 mei). An ULTIMATE guide to After Effects Character Rigging. YouTube. Geraadpleegd op 7 januari 2023 https://www.youtube.com/watch?v=AcEIT03Mrzk
+
 horribleHorris. (2019, 23 april). Pins and Bones with DUIK in After Effects. YouTube. Geraadpleegd op 11 januari 2023 https://www.youtube.com/watch?v=qKwxqt4nfqU
 Rigging/868608893?via=user-profile
+
 Freitag, J. (z.d.). Professional Character Design & Rigging. Skillshare. Geraadpleegd op 16 januari 2023 https://www.skillshare.com/en/classes/Professional-Character-Design-Rigging/868608893?via=user-profile
+
 Gillette, E. (z.d.). Break Out of Your Stylistic Rut: How to Improve Your Character Designs Through Emulation. Skillshare. https://www.skillshare.com/en/classes/Break-Out-of-Your-Stylistic-Rut-How-to-Improve-Your-Character-Designs-Through-Emulation/1718940310
+
+Belvisi, M. (z.d.). Learn to Draw Cartoon Backgrounds for Animation. Skillshare. Geraadpleegd op 23 januari 2023, van https://www.skillshare.com/en/classes/Learn-to-Draw-Cartoon-Backgrounds-for-Animation/509494134?via=search-layout-grid
+
+Castello, J. (2019, 20 september). Wot I Think: Little Misfortune. Geraadpleegd op 23 januari 2023, van https://www.rockpapershotgun.com/little-misfortune-review
+
+VFXRZ. (2019, 11 februari). Duik Bassel Tutorial Part 8 of 30 | Dog Rigging & Animation| After Effects,Motion Graphics. YouTube. Geraadpleegd op 26 januari 2023, van https://www.youtube.com/watch?v=APaUpHDYz7c

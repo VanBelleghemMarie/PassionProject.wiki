@@ -41,8 +41,9 @@ In het zijaanzicht valt je character wat achterover door hoe de benen staan en h
 zorg dat deze in dezelfde stijl is als de mama en de papa. Nu lijkt het of de kop wat teveel 'in' de hond zit. Zorg ook dat je heb goed op de grond tekent en dat de poten even lang zijn.
 
 ## achtergrond
- De strokes zijn wat te dik, ze nemen de aandacht weg van de characters. Probeer je diepte voor te stellen met de fill colors.
+De strokes zijn wat te dik, ze nemen de aandacht weg van de characters. Probeer je diepte voor te stellen met de fill colors.
 Je zou ook beter zo weinig mogelijk verschillende kleuren gebruiken in de achtergrond zodat deze niet afleid van de characters.
+Het perspectief klopt weer niet. (Hier gaf ik de uitleg dat dit een keuze was gebaseerd op het spel little misfortune - zie [blog](https://github.com/VanBelleghemMarie/PassionProject/wiki/Blog#inspiratie-achtergronden))
 Je zou ook het foute perspectief kunnen overdrijven zodat je ziet dat het de bedoeling is. 
 
 ## planning 3

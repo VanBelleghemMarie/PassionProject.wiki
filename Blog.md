@@ -153,6 +153,8 @@ Ik heb al wat dingen uitgeprobeerd voor de walk cycle animatie in duik bassel, m
 
 # 23/01
 Vandaag moesten we op school ons werk aan elkaar tonen. Ik zie dat ik wel erg achter sta in vergelijking met andere mensen.
+
+## skillshare achtergronden
 Ik heb ook nog een les gevolgd op skillshare waar ik nog meer kon leren over hoe je goede achtergronden kan tekenen voor animaties.
 
 ![Screenshot 2023-01-23 at 16 29 47](https://user-images.githubusercontent.com/55881701/215119926-c4026cc2-3a9e-45c4-8aa5-ddc5428149a4.png)
@@ -168,6 +170,7 @@ Dan maakte ik een schets van hoe ik ongeveer wilde dat de living er uit zag:
 Daarna probeerde ik enkele van de dingen uit de skillshare les toe te passen in mijn eigen schets:
 ![living room2](https://user-images.githubusercontent.com/55881701/215121160-afe08b78-e5c2-44d4-bd40-5dac76d6b0cb.png)
 
+## inspiratie achtergronden
 Voor de manier van tekenen heb ik gekeken naar hoe ze dit in het spel little misfortune doen. Je kan moelijk een jusit perspectief gebruiken als de camera moet meebewegen met je character. Hier zag ik dat ze dit foute perspectief heel erg overdreven.
 Op deze site kan je een paar voorbeelden zien hiervan
 ![Screenshot 2023-01-27 at 16 28 10](https://user-images.githubusercontent.com/55881701/215123762-02760fa8-a910-4f20-ba1d-4b7397c97f19.png)
@@ -176,11 +179,14 @@ _(Castello, 2019)_
 
 
 # 24/01
+## coach gesprek
 Ik had vandaag weer een gesprek met mijn coach. Daar besproken we weer mijn vooruitgang. Alles wat we besproken hebben kan je [hier](https://github.com/VanBelleghemMarie/PassionProject/wiki/Feedback#2401) vinden.
 
+## Meer honden
 Daarna maakte ik wat andere schetsen voor de hond en gebruikte ik uiteindelijk een simpelere versie van een van de eerste honden die ik had getekend en zette ik deze over in illustrator.
 ![Hond2](https://user-images.githubusercontent.com/55881701/215125073-c439f004-4dec-44b8-a6dd-09418f013c02.png)
 
+## walk cycle papa
 Ik heb ook de walk cycle van de papa in duik bassel volledig geanimeerd. Het klopt nog niet helemaal, maar ik heb besloten om eerst de andere dingen verder te animeren en illustreren om geen tijd tekort te komen.
 
 # 25/01
@@ -195,6 +201,8 @@ Ik animeerde deze items dan ook al in de scène.
 
 
 # 26/01
+
+## animaties hond pt 1.
 Vandaag animeerde ik de walk cycle van de hond. Hiervoor keek ik naar een tutorial op youtube omdat er toch nog een verschil is tussen die van dieren en mensen.
 
 ![Screenshot 2023-01-27 at 14 45 13](https://user-images.githubusercontent.com/55881701/215127898-eed3bbc9-2667-4584-8187-214e2391e98f.png)
@@ -207,15 +215,19 @@ Ook animeerde ik de hond die naar een spelboog gaat:
 
 ![20230127_165208](https://user-images.githubusercontent.com/55881701/215129512-b71cd8cb-1702-4a22-bff3-06476f2c9d9c.GIF)
 
+## Interface
 Dan begon ik ook met een design te maken voor de interface zelf:
 
 ![Screenshot 2023-01-27 at 16 53 48](https://user-images.githubusercontent.com/55881701/215129799-c8cea6ab-5b19-42d5-815c-3b4e7e28d761.png)
 
+## Tap aniamtie
 en als laatste animeerde ik kan nog een tik animatie die dient om aan te tonen dat de gebruiker tikt op het scherm:
 
 ![20230127_165541](https://user-images.githubusercontent.com/55881701/215130375-17ac30f1-06d9-46c5-890b-5d5a8c890b74.GIF)
 
 # 27/01
+
+#illustratie achtergronden final
 Vandaag werkte ik de achtergronden voor de tuin en voor het wandelen af.
 
 Tuin:

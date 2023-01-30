@@ -14,7 +14,7 @@ juli en augustus zijn het drukst: piek bij de katten, rond de 100 katten honden 
 nu is het de kalmste periode voor de katten, bij de honden blijft het druk maar hebben we ook een piek net voor de vakantie
 ## Hoe lang zitten honden hier ongeveer?
 2 maanden voor honden
-bij katten is dat anders omdat kittens er blijven tot ze 12 maanden zijn - dus gemiddeld 3 maanden
+bij katten is dat anders omdat kittens er blijven tot ze 12 weken oud zijn - dus gemiddeld 3 maanden
 
 ## heeft het ras van de honden iets te maken met hoe snel ze geadopteerd worden? 
 mechalaars en stafferts. Die hebben het moeilijk.

@@ -220,7 +220,7 @@ Dan begon ik ook met een design te maken voor de interface zelf:
 
 ![Screenshot 2023-01-27 at 16 53 48](https://user-images.githubusercontent.com/55881701/215129799-c8cea6ab-5b19-42d5-815c-3b4e7e28d761.png)
 
-## Tap aniamtie
+## Tap animatie
 en als laatste animeerde ik kan nog een tik animatie die dient om aan te tonen dat de gebruiker tikt op het scherm:
 
 ![20230127_165541](https://user-images.githubusercontent.com/55881701/215130375-17ac30f1-06d9-46c5-890b-5d5a8c890b74.GIF)

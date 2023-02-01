@@ -250,6 +250,16 @@ _final_
 ![straat](https://user-images.githubusercontent.com/55881701/215130995-6fd14300-ba5b-466b-ad43-4d421e1cb360.jpg)
 
 
+# 1/02
+
+Vandaag voegde ik muziek toe aan mijn demo voor de app. 
+Intro: Music by [OYStudio]( https://pixabay.com/nl/users/oystudio-24430395/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842)
+
+Spel: Music by [Lesfm](https://pixabay.com/nl/users/lesfm-22579021/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=118816) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842)
+
+Slaapmuziek: Music by [https://pixabay.com/nl/users/sergequadrado-24990007/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=113104](SergeQuadrado) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842)
+
+
 
 
 

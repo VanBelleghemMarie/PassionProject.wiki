@@ -43,12 +43,9 @@ Enkele rassen die men vaak als onveilig voor kinderen zien zijn de zogenoemde ve
 S.(2021). Alles over honden: Honden en jonge kinderen. Retrieved on December 2, 2022, from https://www.allesoverhondenrassen.nl/honden-en-jonge-kinderen/
 
 # Mijn hond en ik
-Dusauchoit, C. (2019), Mijn hond en ik. Van Halewyck.
-
-Mijn hond en ik, chris dusauchoit & van halewyck (2019)
+Omdat ik niet het gevoel had dat ik genoeg over honden ken om echt aan de opdracht te beginnen het ik het boek mijn hond en ik (Dusauchoit, 2019) gelezen. De volgende info komt uit dit boek.
 
 p 6:
-
 Je hebt maar een paar dingen echt nodig voor je hond:
 
 - Een matje
@@ -458,8 +455,18 @@ Later ging ik op zoek naar videos waar mensen uitleg gaven over character design
 - Geen verticale lijnen die met let lichaam moeten meebewegen
 - Geen textures en gradients die over verschillende delen van het lichaam doorgetrokken worden.
 
+## Wandelen met de hond
+Na nog wat meer research te doen naar hoe kinderen met een hond zouden moeten wandelen vond ik een artikel. Hierin zegt Stolp (2020) dat kindjes best gewoon niet met de hond wandelen tot ze 12-14 jaar zijn. Ze zegt dat dit vooral komt omdat zelf kleine hondjes veel sterker zijn dan kindjes en er zo ongelukken kunnen gebeuren.
+
 
 # Bibliografie
+Dusauchoit, C. (2019). _Mijn hond en ik_. Van Halewyck.
+
+Mijn hond en ik, chris dusauchoit & van halewyck (2019)
+
+
 ZeBirdBrain. (2020). The big DON’Ts of Character design for rigging - (Part 1). YouTube. Geraadpleegd op 17 januari 2023 https://www.youtube.com/watch?v=bHtjXRg5gg8
 
 Foychuk, E. (z.d.). How To DESIGN CHARACTERS for comics, games, and animation. Skillshare. Geraadpleegd op 17 januari 2023, van https://www.skillshare.com/en/classes/How-To-DESIGN-CHARACTERS-for-comics-games-and-animation/1139312835?via=video-control-bar
+
+Stolp, M. (2020, 15 oktober). Ontspannen wandelen met kind en hond. Baby en Kind. Geraadpleegd op 28 januari 2023, van https://www.babyenkind.nl/kind-van-6-tot-12-jaar/opvoeding/ontspannen-wandelen-met-hond-en-kinderen/

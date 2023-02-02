@@ -49,7 +49,7 @@ Je zou ook het foute perspectief kunnen overdrijven zodat je ziet dat het de bed
 ## planning 3
 Zorg dat je een lijst maakt met wat belangrijkst is en ga deze dan af terwijl je werkt. Zo kan je zeker tegen volgende week de belangrijkste dingen tonen.
 
-# 30/01
+# 31/01
 
 ## Proefpresentatie
 Het is goed, let wel zeker op je taal. Het duurt nu wel erg lang tot je de demo toont en zo kan je de jury misschien wat kwijt zijn. Je kan na je core project statement al een demo of een teaser tonen van wat je gemaakt hebt.

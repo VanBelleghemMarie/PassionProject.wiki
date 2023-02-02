@@ -297,6 +297,7 @@ Dit loste het probleem op dat ik had omdat ik de animaties op de grootte van de 
 
 Verder heb ik alle teksten op deze manier toegevoegd en de animaties opgesplitst zodat je de app echt kon gebruiken in XD. 
 
+## character design - fixen
 Ik heb ook nog de handen van de papa aangepast in het zijaanzicht nadat mijn coach opmerkte dat deze niet in de juiste richting wezen.
 
 <img width="132" alt="Screenshot 2023-02-02 at 00 49 42" src="https://user-images.githubusercontent.com/55881701/216197146-a27f225e-21aa-49db-b346-892b958f25e5.png">

@@ -249,18 +249,83 @@ _final_
 
 ![straat](https://user-images.githubusercontent.com/55881701/215130995-6fd14300-ba5b-466b-ad43-4d421e1cb360.jpg)
 
+# 28/01
+Vandaag maakte ik de animatie voor de hond die aan het slapen is. Ik had hier eerst een versie gemaakt waar de hond nog naar zijn bed liep en dan ging liggen maar het lukte niet om dan een mooie overgang te maken naar waar hij aan het slapen was. Dan heb ik besloten dat het toch niet aan het verhaal bijdraagt en heb ik het gewoon weg gelaten.
+
+![20230202_003810](https://user-images.githubusercontent.com/55881701/216192382-7b37d030-1fb6-44b5-93b0-868740305524.GIF)
+
+# 29/01
+Vandaag maakte ik nog enkele kleine aanpassingen aan de animatie waar de hond aan het slapen is.
+
+Ik ben ook begonnen aan de laatste scène waar mama de hond uit laat. Hiervoor heb ik eerst voor de andere hond een walk cycle gemaakt. Voor onze eigen hond heb ik die gebruikt van de vorige scènes.
+![20230202_004608](https://user-images.githubusercontent.com/55881701/216193530-e7627dd3-e742-41ae-846e-5fc1cef33cc2.GIF)
+
+# 30/01
+
+Vandaag illustreerde ik nog een nieuw character: het baasje van de andere hond. Deze zette ik over in illustrator.
+
+<img width="1435" alt="Screenshot 2023-02-02 at 00 50 13" src="https://user-images.githubusercontent.com/55881701/216193985-3366996e-c13b-4108-8471-04c76a35561a.png">
+
+## Hond uitlaten 
+Ik maakte dan voor haar en voor de mama een walk cycle. Ook liet ik ze beide knikken en zwaaien. Als laatste heb ik dan weer de klik animaties toegevoegd en heb ik ook een animatie gemaakt om de hond te aaien.
+
+![Screenshot 2023-01-31 at 00 49 46](https://user-images.githubusercontent.com/55881701/216194211-31c25730-17c2-4245-bb24-48785415fe0d.png)
+
+![Screenshot 2023-02-01 at 19 30 10](https://user-images.githubusercontent.com/55881701/216194248-2df996c4-f228-42a3-bb31-baa85e85f42b.png)
+
+Ik bereidde ook al een presentatie voor die ik dan voor mijn proefpresentatie voor morgen kon gebruiken.
+
+# 31/01
+
+Vandaag had ik op mijn coach gesprek een proefpresentatie ingepland. Ik overliep de volledige presentatie en kreeg heel wat feedback van mijn coach, deze kan je [hier](https://github.com/VanBelleghemMarie/PassionProject/wiki/Feedback#3101) terugvinden.
+
+## Interface design
+Na mijn coach gesprek moest ik dus eerst zorgen dat mijn design af was voor ik aan de rest verder werkte. Eerst zocht ik nog wat voorbeelden op van hoe mensen teksten bij hun verhaaltjes zetten. Toen vond ik dit voorbeeld op dribbble :
+
+![Screenshot 2023-02-01 at 21 08 05](https://user-images.githubusercontent.com/55881701/216196139-7ab5a072-7642-4786-b6ad-e25816cecf34.png)
+(Migulko, 2022)
+
+Hier worden verschillende tekentjes gebruikt waar je kan op klikken en dan krijg je een groot blok te zien met veel tekst, of kan je ergens binnen kijken, ...
+
+![Screenshot 2023-02-01 at 21 07 55](https://user-images.githubusercontent.com/55881701/216196319-643708bf-f693-4f24-8b6a-da7ae2675d53.png)
+(Migulko, 2022)
+
+Ik vond het wel interessant om iets gelijkaardigs te gebruiken, maar dan voor kleine stukjes tekst. Deze dienen dan om uitleg te geven bij wat je moet doen of tonen dat je daar moet op klikken om door te gaan. 
+Dit loste het probleem op dat ik had omdat ik de animaties op de grootte van de ipad had gemaakt. Ik had dus geen rekening gehouden met de tekst die ik er onder wilde plaatsen.
+
+<img width="1123" alt="Screenshot 2023-02-02 at 01 05 41" src="https://user-images.githubusercontent.com/55881701/216196850-d93c786f-5dab-4f38-9e48-e7c78019e9eb.png">
+
+Verder heb ik alle teksten op deze manier toegevoegd en de animaties opgesplitst zodat je de app echt kon gebruiken in XD. 
+
+Ik heb ook nog de handen van de papa aangepast in het zijaanzicht nadat mijn coach opmerkte dat deze niet in de juiste richting wezen.
+
+<img width="132" alt="Screenshot 2023-02-02 at 00 49 42" src="https://user-images.githubusercontent.com/55881701/216197146-a27f225e-21aa-49db-b346-892b958f25e5.png">
 
 # 1/02
+Ik heb eerst het volledige design afgewerkt.
+Hier zie je enkele stappen die ik nam voor ik daartoe kwam:
 
-Vandaag voegde ik muziek toe aan mijn demo voor de app. 
-Intro: Music by [OYStudio]( https://pixabay.com/nl/users/oystudio-24430395/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842)
+Eerste design:
+<img width="1145" alt="Screenshot 2023-02-01 at 20 13 21" src="https://user-images.githubusercontent.com/55881701/216197446-98d6a78f-e4bf-485c-8559-be4472a2cab9.png">
 
-Spel: Music by [Lesfm](https://pixabay.com/nl/users/lesfm-22579021/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=118816) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842)
+Verhaal:
+<img width="1087" alt="Screenshot 2023-02-01 at 20 17 41" src="https://user-images.githubusercontent.com/55881701/216197518-a760908d-e46f-4cc1-8a36-b543d0f91647.png">
 
-Slaapmuziek: Music by [https://pixabay.com/nl/users/sergequadrado-24990007/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=113104](SergeQuadrado) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=131842)
+Beginschermen:
+<img width="985" alt="Screenshot 2023-02-01 at 20 19 10" src="https://user-images.githubusercontent.com/55881701/216197615-20db1afb-1b7e-445a-be4b-147ec7c729b7.png">
+
+Finaal design:
+<img width="1128" alt="Screenshot 2023-02-01 at 20 17 29" src="https://user-images.githubusercontent.com/55881701/216197635-57525664-38a0-4677-a669-1a54d90ce445.png">
+
+Dan heb ik en screenrecording gemaakt van hoe je de app gebruikt en deze in premiere pro wat bijgewerkt zodat de problemen die er dor XD in zaten er uit waren.
+Ook voegde ik dan muziek en geluidseffecten toe. Deze haalde ik van pixabay.
+
+Music by [geoffharvey](https://pixabay.com/nl/users/geoffharvey-9096471/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=122726) from [Pixabay](href="https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=122726)
+
+click: Sound Effect by [u_2fbuaev0zn](https://pixabay.com/nl/users/u_2fbuaev0zn-30247713/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=121244) from [Pixabay](https://pixabay.com/sound-effects//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=music&amp;utm_content=121244)
 
 
-
+<img width="1118" alt="Screenshot 2023-02-02 at 01 29 00" src="https://user-images.githubusercontent.com/55881701/216200699-5d39bd75-2833-4f42-a1cd-302257da33ee.png">
 
 
 
@@ -280,3 +345,5 @@ Belvisi, M. (z.d.). Learn to Draw Cartoon Backgrounds for Animation. Skillshare.
 Castello, J. (2019, 20 september). Wot I Think: Little Misfortune. Geraadpleegd op 23 januari 2023, van https://www.rockpapershotgun.com/little-misfortune-review
 
 VFXRZ. (2019, 11 februari). Duik Bassel Tutorial Part 8 of 30 | Dog Rigging & Animation| After Effects,Motion Graphics. YouTube. Geraadpleegd op 26 januari 2023, van https://www.youtube.com/watch?v=APaUpHDYz7c
+
+Migulko, T. (2022, 29 augustus). Farm life iPad book. Dribbble. Geraadpleegd op 31 januari 2023, van https://dribbble.com/shots/19201857-Farm-life-iPad-book

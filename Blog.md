@@ -328,6 +328,10 @@ click: Sound Effect by [u_2fbuaev0zn](https://pixabay.com/nl/users/u_2fbuaev0zn-
 <img width="1118" alt="Screenshot 2023-02-02 at 01 29 00" src="https://user-images.githubusercontent.com/55881701/216200699-5d39bd75-2833-4f42-a1cd-302257da33ee.png">
 
 
+Als laatste maakt ik nog een app icoontje:
+
+<img width="523" alt="Screenshot 2023-02-02 at 00 49 23" src="https://user-images.githubusercontent.com/55881701/216200965-01ba2254-20d8-4ee3-9b7c-33d64e802d6b.png">
+
 
 # bibliografie
 Dusauchoit, C. (2019). Mijn hond en ik. Kalmthout: Van Halewyck.

@@ -49,4 +49,17 @@ Je zou ook het foute perspectief kunnen overdrijven zodat je ziet dat het de bed
 ## planning 3
 Zorg dat je een lijst maakt met wat belangrijkst is en ga deze dan af terwijl je werkt. Zo kan je zeker tegen volgende week de belangrijkste dingen tonen.
 
+# 30/01
+
+## Proefpresentatie
+Het is goed, let wel zeker op je taal. Het duurt nu wel erg lang tot je de demo toont en zo kan je de jury misschien wat kwijt zijn. Je kan na je core project statement al een demo of een teaser tonen van wat je gemaakt hebt.
+Zorg dat je nu eerst en vooral je app design afwerkt. 
+
+In een email liet mijn coach me dan nog weten dat ik ook nog mag vermelden wat er in de toekomst nog kan gedaan worden of wat ik er nog had willen insteken dat niet gelukt is. Ook kan ik vermelden wat ik heb geleerd, niet enkel van design maar ook bv. time management.
+
+## App design
+Ik zou een moderner font kiezen. Zeker nu met die schaduw is het veel te zwaar. Zorg dat het licht en leesbaar blijft. Ik zou de animatie ook fullscreen zetten in plaats van die blob er rond te zetten. Het zou ook beter zijn om met wit te werken of met dat blauw of oranje van de characters in de app. Nu voelt alles heel bruin aan. Dat zou ik voor de achtergrond van de videos houden.
+
+## Vooruitgang
+Je hebt zeker veel gedaan sinds de vorige keer dat we elkaar zagen. Het zal dus wel lukken om tegen donderdag alles af te hebben
 

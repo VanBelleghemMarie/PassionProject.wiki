@@ -319,6 +319,8 @@ Beginschermen:
 Finaal design:
 <img width="1128" alt="Screenshot 2023-02-01 at 20 17 29" src="https://user-images.githubusercontent.com/55881701/216197635-57525664-38a0-4677-a669-1a54d90ce445.png">
 
+## Monteren
+
 Dan heb ik en screenrecording gemaakt van hoe je de app gebruikt en deze in premiere pro wat bijgewerkt zodat de problemen die er dor XD in zaten er uit waren.
 Ook voegde ik dan muziek en geluidseffecten toe. Deze haalde ik van pixabay.
 

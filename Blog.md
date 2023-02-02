@@ -295,6 +295,7 @@ Dit loste het probleem op dat ik had omdat ik de animaties op de grootte van de 
 
 <img width="1123" alt="Screenshot 2023-02-02 at 01 05 41" src="https://user-images.githubusercontent.com/55881701/216196850-d93c786f-5dab-4f38-9e48-e7c78019e9eb.png">
 
+## Interface - animaties en toevoegen
 Verder heb ik alle teksten op deze manier toegevoegd en de animaties opgesplitst zodat je de app echt kon gebruiken in XD. 
 
 ## character design - fixen
